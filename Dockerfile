@@ -1,0 +1,1 @@
+FROM mattermost/mattermost-enterprise-edition:release-11
