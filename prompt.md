@@ -1,0 +1,3 @@
+Je suis en train de configurer mattermost et keycloak pour le laboratoire thesufficiencylab.org/ (WSL) Le choix est d'avoir mattermost (avec une licence entreprise) pour de la collaboration internationale. j'ai déjà installé sur clever cloud keycloak (KC) et mattermost (MM) les urls sont: auth.thesufficiencylab.org community.thesufficiencylab.org le WSL souhaite que des personnes de confiances animent des canaux mattermost et soient responsables des invitations, je souhaite pouvoir paramétrer proprement KC et MM
+
+we have a 1000 seats licence for a pro version part of the NGO program of mattermost.

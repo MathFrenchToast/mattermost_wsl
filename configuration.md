@@ -13,7 +13,6 @@ Activer la licence Enterprise sur MM
 
 ### Actions dans la Console Keycloak
 
-
 1. **Activer l'auto-inscription** :
 * Allez dans **Realm Settings** > **Login**.
 * Activez **User registration**.
