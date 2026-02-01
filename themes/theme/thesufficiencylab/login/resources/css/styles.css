@@ -1,0 +1,62 @@
+/* Custom styles for The Sufficiency Lab */
+
+:root {
+    --primary-color: #ffcc33; /* Updated to match the yellow in the logo */
+    --accent-color: #008c4a;
+    --text-color: #888888;
+    --bg-color: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color) !important;
+    font-family: 'Open Sans', sans-serif !important;
+    color: var(--text-color) !important;
+}
+
+#kc-header {
+    display: block !important;
+}
+
+#kc-header-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0 20px 0;
+    font-size: 0;
+}
+
+#kc-header-wrapper::after {
+    content: "";
+    display: block;
+    background: url('../img/logo.png') no-repeat center;
+    background-size: contain;
+    width: 200px;
+    height: 100px;
+}
+
+.card-pf {
+    border-top: 5px solid var(--primary-color) !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+}
+
+.btn-primary {
+    background-color: var(--accent-color) !important;
+    border-color: var(--accent-color) !important;
+}
+
+.btn-primary:hover {
+    background-color: #006b38 !important;
+    border-color: #006b38 !important;
+}
+
+#kc-page-title {
+    color: var(--text-color) !important;
+}
+
+a {
+    color: var(--accent-color) !important;
+}
+
+a:hover {
+    color: #006b38 !important;
+}
